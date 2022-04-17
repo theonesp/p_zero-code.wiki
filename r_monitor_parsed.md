@@ -30,7 +30,7 @@ Name | Datatype | Null Option | Comment | Is Key | Stored Transformed Created
 `hr_ecg`|INTEGER |
 `hr_osc`|INTEGER |
 `rr_ip`|INTEGER |
-`rr|INTEGER |
+`rr`|INTEGER |
 `o2_sup`|INTEGER |
 `pa_s`|INTEGER |
 `presn`|INTEGER |
