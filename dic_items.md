@@ -1,5 +1,5 @@
-Reference document to build a d_items table.
-d_items table is a dictionary to read chart_events table. 
+Reference document to build a dic_items table.
+dic_items table is a dictionary to read chart_events table. 
 
 How a row of r_monitor table is generated:
 
