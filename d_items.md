@@ -12,7 +12,7 @@ Whenever any of the clinical records that are used to calculate the NEWS_2 are i
 
 - patnr: medical history number.
 
-- id:  no info. ask gemma team.
+- id:  random number assigned to every patient to anonimize patnr
 
 - user: Is the user who has triggered the NEWS_2 calculation by entering one of the variables. If the user is WSBETTERCARE it means that it has been using a data capture equipment, either an ICU monitor or a mobile device.
 
