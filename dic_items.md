@@ -30,3 +30,9 @@ Whenever any of the clinical records that are used to calculate the NEWS_2 are i
 
 - aillat: mark that warns that a single clinic record already has a value too deviated to activate the rapid response equipment. for example a heart rate with a value of 150.
 
+
+| item_id  |label   |variable   | source     |comments |
+|---|---|---|---|---|
+| 1  | Presión Arterial  |   |   |   |
+|   |   |   |   |   |
+|   |   |   |   |   |
