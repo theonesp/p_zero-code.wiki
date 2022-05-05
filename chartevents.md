@@ -1,4 +1,4 @@
-**Table source:** CareVue and Metavision ICU databases.
+**Table source:** Hospital Clinic HIS (based on SAP).
 
 **Table purpose:** Contains all charted data for all patients.
 
