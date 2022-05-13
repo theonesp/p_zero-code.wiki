@@ -39,9 +39,9 @@ Is the user who has triggered the NEWS_2 calculation by entering one of the vari
 
 If all the required clinical records are present, the parameter NEWS_2 is calculated as a clinical record. In the vpid field is the ID of the created clinical record, which is linked to the VPID of the clinical records table.
 
-## `itemid`
+## `item_id`
 
-Identifier for a single measurement type in the database. Each row associated with one `ITEMID` (e.g. 212) corresponds to an instantiation of the same measurement (e.g. heart rate).
+Identifier for a single measurement type in the database. Each row associated with one `item_id`.
 
 ## `store_date`
 
@@ -53,5 +53,5 @@ Records the time at which an observation was stored by the monitor.
 
 ## `value`
 
-Contains the value measured for the concept identified by the `ITEMID`.
+Contains the value measured for the concept identified by the `item_id`.
 
