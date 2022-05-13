@@ -15,12 +15,12 @@
 Name | Postgres data type
 ---- | ----
 item_id | INT
-label | VARCHAR(200)
-links_to | VARCHAR(50)
-category | VARCHAR(100)
-unit | VARCHAR(100)
-description| VARCHAR(30)
-source | VARCHAR(20)
+label | VARCHAR()
+links_to | VARCHAR()
+category | VARCHAR()
+unit | VARCHAR()
+description| VARCHAR()
+source | VARCHAR()
 
 
 # Detailed Description
