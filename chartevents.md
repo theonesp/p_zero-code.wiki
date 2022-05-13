@@ -6,7 +6,7 @@
 
 **Links to:**
 
-* dic_items on `ITEMID`
+* dic_items on `item_id`
 
 # Brief summary
 
