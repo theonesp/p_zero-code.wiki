@@ -17,10 +17,10 @@ CHARTEVENTS contains all the charted data available for a patient. During their 
 Name | Postgres data type | In r_monitor_parsed | In futuresources
 ---- | -------- | ----  | ----
 patnr | INT | Y | 
-usuari | NUMBER(7,0) | Y |
-vpid | NUMBER(7,0) | Y | 
+usuari | NUMBER() | Y |
+vpid | NUMBER() | Y | 
 store_date| DATE  | Y | 
-store_time| NUMBER(7,0) | Y | 
+store_time| NUMBER() | Y | 
 item_id| DATE | Y | 
 value| DATE | Y | 
 
@@ -29,21 +29,29 @@ value| DATE | Y |
 
 ## `patnr`
 
-Identifiers which specify the patient: `patnr` is unique to a patient.
+Identifier that specifies is unique to a patient, the medical history number.
+
+## `usuari`
+
+Is the user who has triggered the NEWS_2 calculation by entering one of the variables. If the user is WSBETTERCARE it means that it has been using a data capture equipment, either an ICU monitor or a mobile device.
+
+## `vpid`
+
+If all the required clinical records are present, the parameter NEWS_2 is calculated as a clinical record. In the vpid field is the ID of the created clinical record, which is linked to the VPID of the clinical records table.
 
 ## `itemid`
 
 Identifier for a single measurement type in the database. Each row associated with one `ITEMID` (e.g. 212) corresponds to an instantiation of the same measurement (e.g. heart rate).
 
-## `CHARTTIME`, `STORETIME`
+## `store_date`
 
-`CHARTTIME` records the time at which an observation was made, and is usually the closest proxy to the time the data was actually measured. `STORETIME` records the time at which an observation was manually input or manually validated by a member of the clinical staff.
+Records the date at which an observation was stored by the monitor.
 
-## `VALUE`, `VALUENUM`
+## `store_time`
 
-`VALUE` contains the value measured for the concept identified by the `ITEMID`. If this value is numeric, then `VALUENUM` contains the same data in a numeric format. If this data is not numeric, `VALUENUM` is null. In some cases (e.g. scores like Glasgow Coma Scale, Richmond Sedation Agitation Scale and Code Status), `VALUENUM` contains the score and `VALUE` contains the score and text describing the meaning of the score.
+Records the time at which an observation was stored by the monitor.
 
-## `patnr`
+## `value`
 
-`VALUEUOM` is the unit of measurement for the `VALUE`, if appropriate.
+Contains the value measured for the concept identified by the `ITEMID`.
 
