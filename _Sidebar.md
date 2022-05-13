@@ -4,5 +4,6 @@
    * [d_items](https://github.com/theonesp/pzero-code/wiki/d_items)
 * Tables in p_zero
    * [chartevents](https://github.com/theonesp/pzero-code/wiki/chartevents)
+   * [dic_items](https://github.com/theonesp/pzero-code/wiki/dic_items)
 
 * [Overview](https://github.com/theonesp/pzero-code/wiki/Overview)
