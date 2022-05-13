@@ -2,8 +2,6 @@
 
 **Table purpose:** Contains all charted data for all patients.
 
-**Number of rows:** 330,712,483
-
 **Links to:**
 
 * dic_items on `item_id`
