@@ -2,7 +2,7 @@
 * Tables in stage_sild
    * [r_monitor_parsed](https://github.com/theonesp/pzero-code/wiki/r_monitor_parsed)
    * [d_items](https://github.com/theonesp/pzero-code/wiki/d_items)
-* Tables in zero
+* Tables in p_zero
    * [chartevents](https://github.com/theonesp/pzero-code/wiki/chartevents)
 
 * [Overview](https://github.com/theonesp/pzero-code/wiki/Overview)
