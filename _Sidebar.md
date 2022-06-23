@@ -1,5 +1,5 @@
 * [Home](https://github.com/theonesp/pzero-code/wiki)
-  * [r_monitors discrete values code meaning](https://github.com/theonesp/p_zero-code.wiki.git)
+  * [r_monitors discrete values code meaning](https://github.com/theonesp/p_zero-code/wiki/Discrete-values-code-meaning)
 * Tables in stage_sild
    * [r_monitor_parsed](https://github.com/theonesp/pzero-code/wiki/r_monitor_parsed)
    * [admin_events]
