@@ -18,7 +18,7 @@ Name | Datatype | Null Option | Comment | Is Key | Stored Transformed Created
 `data`|DATE |
 `hora`|VARCHAR|
 `patnr`|INTEGER |
-`id|INTEGER |
+`id`|INTEGER |
 `usuari`|VARCHAR|
 `vpid`|INTEGER |
 `vwert`|INTEGER |
