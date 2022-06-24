@@ -28,3 +28,6 @@ envio_medxat_enf |  that a medxat has been sent to the nurse's pager
 envio_email | that an email has been sent (this option is not currently used).
 valors | field of monitor outputs: 'label': value 
 aillat | mark that warns that a single clinic record already has a value too deviated to activate the rapid response equipment. for example a heart rate with a value of 150.
+
+
+
