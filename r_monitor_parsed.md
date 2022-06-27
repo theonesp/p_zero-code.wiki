@@ -3,8 +3,6 @@
 **Purpose:** r_monitor_parsed creates a view which is a derived version of r_monitor where every vital sign within the column value is now an unique column.  
 **Links to:** r_monitor
 
-* idSpecimen on `tablename?`
-
 # Important considerations
 
 * Only the following vitals were found on r_monitor, therefore these are the only vitals being parsed: ESTADO_CONCIENC_,FC_EKG,FC_OSC,FR_IP,FREC_RESP,O_DIS_,PA_S,PRESN_SIS,PULSIOX,PULSO,TEMP_AXI
