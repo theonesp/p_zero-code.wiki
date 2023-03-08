@@ -7,7 +7,9 @@
    * [lab_events]
 * Tables in p_zero
    * [stay_events](https://github.com/theonesp/pzero-code/wiki/stay_events)
-   * [dic_items](https://github.com/theonesp/pzero-code/wiki/dic_items)
+   * [lab_events](https://github.com/theonesp/pzero-code/wiki/lab_events)
+   * [lab_events](https://github.com/theonesp/pzero-code/wiki/monitor_events)
+
  
 
 * [Overview](https://github.com/theonesp/pzero-code/wiki/Overview)
