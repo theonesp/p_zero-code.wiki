@@ -4,9 +4,7 @@
 
 **Links to:**
 
-* `hospital_stays` on `patient_deid` and `hosp_stay_deid`
-* `hospital_stays` on `patient_deid` and `hosp_stay_deid`
-* `admissions` on `patient_deid` and `hosp_stay_deid`
+* `hospital_stays` on `patient_deid`, `hosp_stay_deid` and `stay_deid` 
 
 # Brief summary
 
