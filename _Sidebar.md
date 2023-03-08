@@ -6,7 +6,7 @@
    * [admin_events]
    * [lab_events]
 * Tables in p_zero
-   * [chartevents](https://github.com/theonesp/pzero-code/wiki/chartevents)
+   * [stay_events](https://github.com/theonesp/pzero-code/wiki/stay_events)
    * [dic_items](https://github.com/theonesp/pzero-code/wiki/dic_items)
  
 
