@@ -1,9 +1,3 @@
----
-title: Lab Results Table Description
----
-
-## Table Description
-
 **Table source:** Hospital Clinic HIS (based on SAP), lab_events.
 
 **Table purpose:** This table contains information about laboratory results for each patient's hospital stay.
