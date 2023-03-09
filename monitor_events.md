@@ -8,22 +8,24 @@
 * ,,,,, on `hosp_stay_deid`
 * dic_monitor_events on `m_item_id`, the itmes are:
 
-| Item             | Description                                                |
-|------------------|------------------------------------------------------------|
-| conc_state       | The state of consciousness of the patient                   |
-| hr_ecg           | Heart rate measured by EKG                                  |
-| hr_osc           | Heart rate measured by oscillometry                         |
-| rr_ip            | Respiratory rate measured by impedance pneumography         |
-| rr               | Respiratory rate measured by other means                     |
-| o2_sup           | Oxygen supplement                                          |
-| pa_s             | Systolic arterial pressure                                  |
-| presn            | Blood pressure (systolic and diastolic)                      |
-| pulsiox          | Oxygen saturation measured by pulse oximetry                 |
-| pulse            | Pulse rate                                                 |
-| temp_axi         | Axillary temperature measurement                            |
-| temp_bu          | Temperature measured by bladder ultrasound                   |
-| temp_ct          | Core temperature measurement                                 |
-| temp_tim         | Temperature measured in the tympanic region of the ear canal |
+!! CHECK SNOMED
+
+| Item      | Description                                                         | SNOMED Code                |
+|-----------|---------------------------------------------------------------------|---------------------------|
+| conc_state| The state of consciousness of the patient                             | 271807003                 |
+| hr_ecg    | Heart rate measured by EKG                                          | 364075005                 |
+| hr_osc    | Heart rate measured by oscillometry                                 | 443911005                 |
+| rr_ip     | Respiratory rate measured by impedance pneumography                 | 313168005                 |
+| rr        | Respiratory rate measured by other means                             | 86290005                  |
+| o2_sup    | Oxygen supplement                                                   | 426802006                 |
+| pa_s      | Systolic arterial pressure                                          | 75367002                  |
+| presn     | Blood pressure (systolic and diastolic)                              | 364075005 + 8480-6        |
+| pulsiox   | Oxygen saturation measured by pulse oximetry                         | 271873002                 |
+| pulse     | Pulse rate                                                          | 364075005                 |
+| temp_axi  | Axillary temperature measurement                                    | 16293005                  |
+| temp_bu   | Temperature measured by bladder ultrasound                          | 428421000124106           |
+| temp_ct   | Core temperature measurement                                         | 386725007                 |
+| temp_tim  | Temperature measured in the tympanic region of the ear canal         | 368209003                 |
 
 
 # Brief summary
