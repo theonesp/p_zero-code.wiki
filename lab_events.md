@@ -18,7 +18,7 @@ This table contains information about laboratory results for each patient's hosp
 | hosp_stay_deid    | INTEGER    | Unique identifier for each hospital stay       |
 | stay_deid         | INTEGER    | Unique identifier for each stay                 |
 | ou_med_ref        | VARCHAR(50)| Unknown                                        |
-| care_level_type_ref | VARCHAR(50) | Unknown                                       |
+| care_level_type_ref | VARCHAR(50) | !!!! QUITAR|
 | extrac_date_deid  | TIMESTAMP | Date of extraction for each record              |
 | lab_ref           | VARCHAR(50)| Unknown                                        |
 | descr             | VARCHAR(500)| Description of the lab result                  |
