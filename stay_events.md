@@ -10,7 +10,7 @@
 
 # Brief summary
 
-The ´stay_events´ table in the relational database represents each period of time spent in the hospital's conventional ward. Each row in the table corresponds to a stay that starts either on the day of admission or at the discharge from the ICU if required, and ends either with the patient's discharge or transfer to the ICU. The table contains information on the length of stay, mortality at admission, and the date of admission. If the patient requires ICU care at the end of their stay, this information is also recorded in the table.
+The `stay_events` table in the relational database represents each period of time spent in the hospital's conventional ward. Each row in the table corresponds to a stay that starts either on the day of admission or at the discharge from the ICU if required, and ends either with the patient's discharge or transfer to the ICU. The table contains information on the length of stay, mortality at admission, and the date of admission. If the patient requires ICU care at the end of their stay, this information is also recorded in the table.
 
 # Table columns
 
