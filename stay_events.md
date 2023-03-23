@@ -9,7 +9,7 @@
 * ,,,,, on `stay_deid`
 
 # Brief summary
-!! TODO improve this:
+!! TODO improve this: review all tables names
 Every row in the `stay_events` table represents a period of time spent in the hospital's conventional ward during a `hosp_stay`. 
 The start time of every stay event can be the begining of the hospital admission or when the patient has left the ICU.
 The end time of every stay event can be the when the patient has left the hospital, when the patient died o when the patient returned to the ICU.
@@ -26,9 +26,9 @@ It's important to note that each patient can have one or multiple `hosp_stay`, a
 | hosp_stay_deid         | INTEGER           | Unique identifier for each hospital stay              |
 | stay_deid              | INTEGER           | Unique identifier for each stay                        |
 | stay_type              | VARCHAR(10)       | Type of hospital stay (ROOM or ICU)                    |
-| hosp_adm_date_deid     | TIMESTAMP         | Hospital admission date for each stay                  |
-| hosp_disch_date_deid   | TIMESTAMP         | Hospital discharge date for each stay                  |
-| hosp_stay_seq_num      | INTEGER           | Sequence number of hospital stays for each patient     |
+|!!! hosp_adm_date_deid     | TIMESTAMP         | Stay admission date for each stay                  |
+| !!!hosp_disch_date_deid   | TIMESTAMP         | Stay discharge date for each stay                  |
+|!!! hosp_stay_seq_num      | INTEGER           | Stay Sequence number within the same hospital stay     |
 | to_icu                 | VARCHAR(5)        | Whether the patient was transferred to ICU or not      |
 | icu_los                | DECIMAL(10,2)     | ICU length of stay                                    |
 | hosp_los               | DECIMAL(10,2)     | Hospital length of stay                               |
