@@ -9,8 +9,12 @@
 * ,,,,, on `stay_deid`
 
 # Brief summary
-
-Every row in the `stay_events` table represents a period of time spent in the hospital's conventional ward during a `hosp_stay`. Each row in the table corresponds to a `stay` that starts either on the day of admission or at the discharge from the ICU if it was required and ended either with the patient's discharge or transfer to the ICU. The table also contains information on the length of stay `hosp_los`, mortality during  `hosp_stay`. If the patient required an ICU transfer, this information was also recorded in `to_icu` field.
+!! TODO improve this:
+Every row in the `stay_events` table represents a period of time spent in the hospital's conventional ward during a `hosp_stay`. 
+The start time of every stay event can be the begining of the hospital admission or when the patient has left the ICU.
+The end time of every stay event can be the when the patient has left the hospital, when the patient died o when the patient returned to the ICU.
+There can be several episodes of being discharged and admited again in the ICU for every hospital stay.
+The table also contains information on the length of stay `hosp_los`, mortality during  `hosp_stay`. If the patient required an ICU transfer, this information was also recorded in `to_icu` field.
 # Table columns
 
 It's important to note that each patient can have one or multiple `hosp_stay`, and each `hosp_stay` can have one or multiple `stays`. Within each `stay`, there is a field called 'hosp_stay_seq_num', which sequentially numbers the order of `stays`. 
