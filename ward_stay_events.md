@@ -6,7 +6,7 @@
 
 * ,,,,, on `patient_deid`
 * ,,,,, on `hosp_stay_deid`
-* ,,,,, on `stay_deid`
+* ,,,,, on `ward_stay_deid`
 
 # Brief summary
 !! TODO improve this: review all tables names
@@ -24,8 +24,8 @@ It's important to note that each patient can have one or multiple `hosp_stay`, a
 |------------------------|-------------------|-------------------------------------------------------|
 | patient_deid           | INTEGER           | Unique identifier for each patient                    |
 | hosp_stay_deid         | INTEGER           | Unique identifier for each hospital stay              |
-| stay_deid              | INTEGER           | Unique identifier for each stay                        |
-| stay_type              | VARCHAR(10)       | Type of hospital stay (ROOM or ICU)                    |
+| ward_stay_deid              | INTEGER           | Unique identifier for each stay                        |
+| ward_stay_type              | VARCHAR(10)       | Type of hospital stay (ROOM or ICU)                    |
 |!!! hosp_adm_date_deid     | TIMESTAMP         | Stay admission date for each stay                  |
 | !!!hosp_disch_date_deid   | TIMESTAMP         | Stay discharge date for each stay                  |
 |!!! hosp_stay_seq_num      | INTEGER           | Stay Sequence number within the same hospital stay     |
