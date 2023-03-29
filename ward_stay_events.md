@@ -24,11 +24,11 @@ It's important to note that each patient can have one or multiple `hosp_stay`, a
 |------------------------|-------------------|-------------------------------------------------------|
 | patient_deid           | INTEGER           | Unique identifier for each patient                    |
 | hosp_stay_deid         | INTEGER           | Unique identifier for each hospital stay              |
-| ward_stay_deid              | INTEGER           | Unique identifier for each stay                        |
-| ward_stay_type              | VARCHAR(10)       | Type of hospital stay (ROOM or ICU)                    |
-|!!! hosp_adm_date_deid     | TIMESTAMP         | Stay admission date for each stay                  |
-| !!!hosp_disch_date_deid   | TIMESTAMP         | Stay discharge date for each stay                  |
-|!!! hosp_stay_seq_num      | INTEGER           | Stay Sequence number within the same hospital stay     |
+| ward_stay_deid         | INTEGER           | Unique identifier for each stay                        |
+| ward_stay_type         | VARCHAR(10)       | Type of hospital stay (ROOM or ICU)                    |
+| ward_adm_date_deid     | TIMESTAMP         | Admission date for each ward stay                  |
+| ward_disch_date_deid   | TIMESTAMP         | Discharge date for each ward stay                  |
+| ward_stay_seq_num      | INTEGER           | Sequence number within the same ward stay     |
 | to_icu                 | VARCHAR(5)        | Whether the patient was transferred to ICU or not      |
 | icu_los                | DECIMAL(10,2)     | ICU length of stay                                    |
 | hosp_los               | DECIMAL(10,2)     | Hospital length of stay                               |
