@@ -7,7 +7,7 @@
    * [lab_events]
 * Tables in p_zero
    * [demog](https://github.com/theonesp/pzero-code/wiki/demog)
-   * [stay_events](https://github.com/theonesp/pzero-code/wiki/stay_events)
+   * [ward_stay_events](https://github.com/theonesp/pzero-code/wiki/ward_stay_events)
    * [lab_events](https://github.com/theonesp/pzero-code/wiki/lab_events)
    * [monitor_events](https://github.com/theonesp/pzero-code/wiki/monitor_events)
    * [diag_events](https://github.com/theonesp/pzero-code/wiki/diag_events)
