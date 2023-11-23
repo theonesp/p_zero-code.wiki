@@ -1,4 +1,4 @@
-**Table source:** Hospital Clinic HIS (based on SAP), lab_events.
+**Table source:** Hospital Clinic HIS (based on SAP), Specific tables: `p_zero_stage.lab_events`.
 
 **Table purpose:** This table contains information about laboratory results for each patient's hospital stay.
 
